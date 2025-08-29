@@ -1,0 +1,72 @@
+{
+  "navigation": {
+    "home": "Home",
+    "solution": "Solution",
+    "about": "About",
+    "contact": "Contact",
+    "pricing": "Pricing"
+  },
+  "common": {
+    "getStarted": "Get Started",
+    "bookDemo": "Book Demo",
+    "learnMore": "Learn More",
+    "startYourJourney": "Start Your Journey",
+    "language": "Language",
+    "english": "English",
+    "tamil": "Tamil",
+    "hindi": "Hindi"
+  },
+  "home": {
+    "hero": {
+      "title": "Empowering Digital",
+      "titleHighlight": "India",
+      "description": "Revolutionary technology solutions designed for the modern Indian market. Building scalable, secure, and innovative platforms that drive digital transformation."
+    },
+    "stats": {
+      "deliveries": "Deliveries Optimized",
+      "uptime": "Uptime",
+      "partners": "Fleet Partners",
+      "support": "Support"
+    },
+    "features": {
+      "title": "Why Choose EK Bharat?",
+      "subtitle": "We combine cutting-edge technology with deep understanding of the Indian market to deliver solutions that truly make a difference.",
+      "lightningFast": {
+        "title": "Lightning Fast",
+        "description": "Built for speed and performance with modern technologies."
+      },
+      "secure": {
+        "title": "Secure & Reliable",
+        "description": "Enterprise-grade security with 99.9% uptime guarantee."
+      },
+      "teamCollab": {
+        "title": "Team Collaboration",
+        "description": "Seamless collaboration tools for distributed teams."
+      },
+      "globalScale": {
+        "title": "Global Scale",
+        "description": "Designed to scale globally with localized solutions."
+      }
+    },
+    "cta": {
+      "title": "Ready to Transform Your Business?",
+      "description": "Join thousands of businesses already using our platform to drive growth and innovation."
+    },
+    "placeholder": {
+      "screenshot": "Product Screenshot Placeholder",
+      "features": "Dashboard • Analytics • Real-time Data"
+    }
+  },
+  "about": {
+    "title": "About EK Bharat",
+    "description": "We are pioneering the digital transformation of India with innovative technology solutions that bridge the gap between traditional businesses and the digital future."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "description": "Ready to transform your business? Get in touch with our team of experts to discuss how we can help you achieve your digital goals."
+  },
+  "solution": {
+    "title": "Our Solutions",
+    "description": "Discover our comprehensive suite of technology solutions designed to accelerate your digital transformation journey and drive sustainable growth."
+  }
+}

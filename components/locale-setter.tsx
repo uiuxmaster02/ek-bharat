@@ -1,0 +1,15 @@
+"use client"
+
+import { useEffect } from 'react'
+import { useLocale } from 'next-intl'
+
+export function LocaleSetter() {
+  const locale = useLocale()
+
+  useEffect(() => {
+    // Set the lang attribute on the html element
+    document.documentElement.lang = locale
+  }, [locale])
+
+  return null
+}
